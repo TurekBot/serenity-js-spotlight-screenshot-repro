@@ -54,10 +54,13 @@ export default defineConfig<SerenityFixtures, SerenityWorkerFixtures>({
         defaultActorName: 'Alice',
         crew: [
             // Take screenshots of failed Serenity/JS Activities, such as a failed assertion, or o failed interaction
-            [ '@serenity-js/web:Photographer', { strategy: 'TakePhotosOfFailures' }],
+            // [ '@serenity-js/web:Photographer', { strategy: 'TakePhotosOfFailures' }],
 
             // Take screenshots of all the Activities, both successful and failed
-            // [ '@serenity-js/web:Photographer', { strategy: 'TakePhotosOfInteractions' }],
+            // -- this is the strategy under which the bug in spec/spotlight-screenshot-bug.spec.ts
+            // reproduces. TakePhotosOfFailures is unaffected, since there's only ever one actor
+            // "failing" at a time.
+            [ '@serenity-js/web:Photographer', { strategy: 'TakePhotosOfInteractions' }],
         ],
 
         /* Maximum time each action such as `click()` can take. Defaults to 0 (no limit). */

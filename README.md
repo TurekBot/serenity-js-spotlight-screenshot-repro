@@ -1,5 +1,24 @@
 # Serenity/JS Playwright Test Template
 
+> **This fork is a minimal bug reproduction**, not a project to build on. It's the official
+> [`serenity-js-playwright-test-template`](https://github.com/serenity-js/serenity-js-playwright-test-template)
+> with one line changed in `playwright.config.ts` (switching `Photographer`'s strategy to
+> `TakePhotosOfInteractions`) and one new file added, `spec/spotlight-screenshot-bug.spec.ts`.
+> See that file for the bug and `spec/multi-actor_scenarios.spec.ts` (already in the template)
+> for the equivalent *working* scenario it's a near-copy of.
+>
+> ```shell
+> npm ci
+> npx playwright install chromium
+> npm test -- --project=chromium spec/spotlight-screenshot-bug.spec.ts
+> ```
+>
+> Then compare, under `reports/serenity-js/test-runs/.../`:
+> - `screenshot-*-alice-enters--buy-groceries--into--*.png`
+> - `screenshot-*-bob-presses-key-enter-in--what-need-*.png`
+>
+> They're pixel-identical.
+
 [![Build Status](https://github.com/serenity-js/serenity-js-playwright-test-template/actions/workflows/main.yml/badge.svg)](https://github.com/serenity-js/serenity-js-playwright-test-template/actions/workflows/main.yml)
 [![NPM Version](https://img.shields.io/npm/v/%40serenity-js%2Fcore?style=flat&logoColor=%23FBD30B&label=Serenity%2FJS&color=%23FBD30B)](https://serenity-js.org/releases/)
 
