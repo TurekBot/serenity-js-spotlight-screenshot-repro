@@ -19,7 +19,7 @@ import { startWithAListContaining } from './todo-list-app/TodoApp';
 //    which is an equally natural way to write a longer scenario.
 //
 // That one difference is enough to make the Photographer
-// (`TakePhotosOfInteractions`, configured in playwright.config.ts) attach
+// (configured in playwright.config.ts) attach
 // screenshots of the wrong actor's browser to the wrong actor's
 // activities. After running this spec, compare:
 //
