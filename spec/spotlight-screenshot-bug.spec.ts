@@ -6,7 +6,7 @@ import { describe, it, test } from '@serenity-js/playwright-test';
 import { startWithAListContaining } from './todo-list-app/TodoApp';
 
 // This file is a minimal reproduction of a Photographer bug: see
-// https://github.com/serenity-js/serenity-js/issues/<TODO> for details.
+// https://github.com/serenity-js/serenity-js/issues/3641 for details.
 //
 // Compare this scenario with the one in multi-actor_scenarios.spec.ts,
 // which this is deliberately a near-copy of. The only difference is WHEN
